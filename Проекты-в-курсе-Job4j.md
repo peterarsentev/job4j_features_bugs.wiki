@@ -5,7 +5,7 @@
 2. Утилиты zip, find. Блок: IO. [Описание](https://github.com/peterarsentev/job4j_features_bugs/wiki/Консольная-утилита:-find).
 3. Граббер для сайта вакансий. Блоки: JDBC. [Описание](https://github.com/peterarsentev/job4j_features_bugs/wiki/Граббер).
 4. Сервис асинхронных очередей. Блок: Threads. [Описание](https://github.com/peterarsentev/job4j_features_bugs/wiki/JMS).
-5. Сервис для кинотеатра. Блок: Web. [Описание](https://github.com/peterarsentev/job4j_features_bugs/wiki/Трекер).
+5. Сервис для кинотеатра. Блок: Web. [Описание](https://github.com/peterarsentev/job4j_features_bugs/wiki/Кинотеатр).
 6. Сайт по поиску работы. Блок: Hibernate. [Описание](https://github.com/peterarsentev/job4j_features_bugs/wiki/Трекер).
 7. Сервис "Список задач". Блок: Hibernate. [Описание](https://github.com/peterarsentev/job4j_features_bugs/wiki/Трекер).
 8. Сервис для регистраций правонарушений. Блок: Spring boot. [Описание](https://github.com/peterarsentev/job4j_features_bugs/wiki/Трекер).
