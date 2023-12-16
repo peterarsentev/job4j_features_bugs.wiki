@@ -2,7 +2,7 @@
 Каждый проект касается одной или нескольких пройденных тем.
 
 1. Трекер. Блоки: ООП. Коллекции, Stream API, JDBC, Hibernate. [Описание](https://github.com/peterarsentev/job4j_features_bugs/wiki/Трекер).
-2. Утилиты zip, find. Блок: IO. [Описание](https://github.com/peterarsentev/job4j_features_bugs/wiki/Трекер).
+2. Утилиты zip, find. Блок: IO. [Описание](https://github.com/peterarsentev/job4j_features_bugs/wiki/Консольная-утилита:-find).
 3. Граббер для сайта вакансий. Блоки: JDBC. [Описание](https://github.com/peterarsentev/job4j_features_bugs/wiki/Трекер).
 4. Сервис асинхронных очередей. Блок: Threads. [Описание](https://github.com/peterarsentev/job4j_features_bugs/wiki/Трекер).
 5. Сервис для кинотеатра. Блок: Web. [Описание](https://github.com/peterarsentev/job4j_features_bugs/wiki/Трекер).
