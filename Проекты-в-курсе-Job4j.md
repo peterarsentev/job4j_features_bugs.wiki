@@ -7,7 +7,7 @@
 4. Сервис асинхронных очередей. Блок: Threads. [Описание](https://github.com/peterarsentev/job4j_features_bugs/wiki/JMS).
 5. Сервис для кинотеатра. Блок: Web. [Описание](https://github.com/peterarsentev/job4j_features_bugs/wiki/Кинотеатр).
 6. Сайт по поиску работы. Блок: Hibernate. [Описание](https://github.com/peterarsentev/job4j_features_bugs/wiki/Трекер).
-7. Сервис "Список задач". Блок: Hibernate. [Описание](https://github.com/peterarsentev/job4j_features_bugs/wiki/Трекер).
+7. Сервис "Список задач". Блок: Hibernate. [Описание](https://github.com/peterarsentev/job4j_features_bugs/wiki/TODO).
 8. Сервис для регистраций правонарушений. Блок: Spring boot. [Описание](https://github.com/peterarsentev/job4j_features_bugs/wiki/Трекер).
 9. Сервис "Конвертер URL". Блок: Spring boot. [Описание](https://github.com/peterarsentev/job4j_features_bugs/wiki/Трекер).
 10. Сервис для социальной сети. Блок: микросервисы. [Описание](https://github.com/peterarsentev/job4j_features_bugs/wiki/Трекер).
